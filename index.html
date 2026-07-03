@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikonika Beautystudio | Nail Salon Seveso</title>
+    <style>
+        :root {
+            --primary: #2c2c2c;
+            --accent: #c48b9f;
+            --accent-light: #f8f0f5;
+            --white: #FFFFFF;
+            --light: #f8f6fa;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            color: var(--primary);
+            background: var(--light);
+            line-height: 1.6;
+        }
+        header {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo img { height: 65px; width: auto; }
+        .call-btn {
+            padding: 0.8rem 1.9rem;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        .call-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 25px rgba(196,139,159,0.3); }
+
+        .hero {
+            background: linear-gradient(135deg, var(--accent-light) 0%, #fffaf5 100%);
+            padding: 6rem 2rem 4rem;
+        }
+        .hero-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+        .hero-text h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            line-height: 1.1;
+        }
+        .hero-text h1 strong { color: var(--accent); font-weight: 700; }
+        .hero-image {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+        }
+        .hero-image img { width: 100%; display: block; }
+
+        .info {
+            padding: 7rem 2rem;
+            background: white;
+        }
+        .info-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6rem;
+        }
+        .btn {
+            padding: 1.1rem 2.6rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+        }
+        .btn-primary:hover { background: #b07a8f; transform: translateY(-3px); }
+
+        .whatsapp-bubble {
+            position: fixed;
+            bottom: 35px;
+            right: 35px;
+            width: 70px;
+            height: 70px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 35px rgba(37,211,102,0.4);
+            z-index: 1000;
+            transition: transform 0.3s;
+        }
+        .whatsapp-bubble:hover { transform: scale(1.1); }
+
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2.8rem 1rem;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content, .info-container { grid-template-columns: 1fr; gap: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <img src="https://i.imgur.com/8PAeuH7.png" alt="Ikonika Beautystudio">
+            </div>
+            <a href="tel:+393759769222" class="call-btn">Chiama Ora</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p style="color: var(--accent); font-weight: 600; letter-spacing: 3px; margin-bottom: 1rem;">NAIL SALON</p>
+                <h1><strong>Ikonika</strong><br>Beautystudio</h1>
+                <p style="font-size: 1.3rem; margin: 1.5rem 0 2rem;">Manicure, Pedicure, Semipermanente e molto altro</p>
+                <a href="tel:+393759769222" class="btn btn-primary">Chiama Ora</a>
+                <a href="https://www.instagram.com/ikonika.beautystudio/" target="_blank" style="margin-left: 20px; color: var(--accent); font-weight: 600; text-decoration: none;">Instagram →</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://i.imgur.com/ebKH4dV.png" alt="Ikonika Beautystudio">
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <div class="info-container">
+            <div>
+                <h2>Benvenuti da <strong>Ikonika Beautystudio</strong></h2>
+                <p style="margin-top: 1.5rem; font-size: 1.15rem;">Via Cacciatori delle Alpi 48, Seveso (MB)</p>
+                <p style="margin-top: 1rem;"><strong>WhatsApp / Tel:</strong> 375 976 9222</p>
+            </div>
+            <div>
+                <a href="https://wa.me/393759769222?text=Ciao%20Ikonika%20Beautystudio%2C%20vorrei%20prenotare%20un%20appuntamento" class="btn btn-primary">Scrivi su WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/393759769222?text=Ciao%20Ikonika%20Beautystudio" class="whatsapp-bubble" title="WhatsApp">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="white">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-3.055 2.29-3.795 6.737-1.637 10.061 1.134 1.813 3.157 2.998 5.25 2.998 1.393 0 2.763-.36 3.97-1.07l.531-.306 5.597 1.468.467-1.467-1.315-5.028.674-.531c.33-.26.924-.868 1.102-1.148 2.423-3.864 1.271-8.859-2.571-11.063a9.768 9.768 0 00-5.038-1.292z"/>
+        </svg>
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Ikonika Beautystudio. Tutti i diritti riservati. | Via Cacciatori delle Alpi 48, Seveso</p>
+    </footer>
+
+</body>
+</html>
